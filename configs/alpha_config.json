@@ -1,0 +1,8 @@
+{
+    "site_name": "Castalian Springs",
+    "site_id": "40SU14",
+    "red_drive_path": "Red_Drive_Raw",
+    "green_drive_path": "Green_Drive_Master",
+    "vault_temp_path": "vault_temp_zarr",
+    "crs": "EPSG:26916"
+}
